@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"nimbus","version":"0.1.0","name":"Nimbus Client","environment":"client",
+"entrypoints":{"client":["nimbus.Nimbus"]},"mixins":["nimbus.mixins.json"],
+"depends":{"minecraft":"1.21.11","fabric-api":"*","java":">=21"}}
